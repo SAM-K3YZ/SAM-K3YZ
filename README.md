@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=36&pause=1000&color=00FF00&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+SAM-K3YZ" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=36&pause=1000&color=00FF00&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Sam+Omaka" alt="Typing SVG" />
 </p>
 
 <h3 align="center">A passionate frontend developer and a graphic designer from Nigeria.</h3>
