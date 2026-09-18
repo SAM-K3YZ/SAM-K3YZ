@@ -16,7 +16,7 @@
   </a>
 </p>
 
-- 🔭 I’m currently working on [SkillSwap]('privately...')
+- 🔭 I’m currently working on [Prego]('privately...')
 
 - 🌱 I’m currently learning **Node.js & Express.js**
 
